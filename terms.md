@@ -4,12 +4,12 @@ title: Terms of Service
 
 # Terms of Service
 
-**Effective date:** December 24, 2026
+**Effective date:** [EFFECTIVE DATE: the date this update is published]
 
 These Terms of Service (the "Terms") are an agreement between you and Bin There Games LLC, a
 Florida limited liability company ("Bin There Games", "we", "us"). They cover our game
-**SEVER // ctrl** (the "Game"), including its updates, its web version, online play, Steam
-Workshop and mod.io features, Steam, Epic, itch.io and Discord features and our websites.
+**SEVER // ctrl** (the "Game"), including its updates, its web version, its online play, its tools
+for sharing creations, its Steam, Epic, itch.io, mod.io and Discord features, and our websites.
 
 By installing, opening or playing the Game, you agree to these Terms. If you don't agree, please
 don't play the Game.
@@ -27,9 +27,13 @@ don't play the Game.
   These Terms are the Game's own terms and add to the store's terms; they don't replace them.
 - **Epic Online Services.** The Epic Games Store version uses Epic Online Services; see
   section 10.
-- **mod.io.** If you use the Game's mod.io features, mod.io's
-  [Terms of Use](https://mod.io/legal/terms) and
-  [Acceptable Use Policy](https://mod.io/legal/aup) also cover your use of mod.io.
+- **The sharing services.** In versions of the Game that support it, players publish and download
+  creations through mod.io or the Steam Workshop (each, a "sharing service"). The sharing
+  service's own terms also cover your use of it:
+  - **mod.io:** its [Terms of Use](https://mod.io/legal/terms) and
+    [Acceptable Use Policy](https://mod.io/legal/aup);
+  - **the Steam Workshop:** the Steam Subscriber Agreement and Steam's
+    [Workshop Legal Agreement](https://steamcommunity.com/sharedfiles/workshoplegalagreement).
 - **Discord.** If you use Discord with the Game, the
   [Discord Terms of Service](https://discord.com/terms) cover your use of Discord.
 - **Privacy.** Our [Privacy Policy](privacy) explains how information is handled.
@@ -82,28 +86,45 @@ We may ask you to remove content that breaks these Terms.
 ## 6. Your creations
 
 **What counts.** Your creations are content you make with the Game's tools: levels, units,
-designs, items you publish to the Steam Workshop or mod.io, and lobby names.
+designs, effects, anything else you publish through a sharing service, and lobby names.
 
 **Who owns what.** You keep ownership of what you create. The Game's own art, code and other
 content inside your creations still belongs to us, and other players' creations inside yours
 still belong to them.
 
-**Your licence to us.** When you share a creation, for example by publishing it to the Steam
-Workshop or mod.io, you give us a worldwide, non-exclusive, royalty-free licence. It lets us
-store, copy, display and distribute the creation, and adapt it (for example, to keep it working
-with new versions of the Game), in connection with running and promoting the Game. We will
-credit you where reasonably possible. The licence ends when you delete the creation, except for
-copies other people already have, creations other players have already built from it (see
-below), and promotional material made before you deleted it.
+**Your licence to us.** When you share a creation, for example by publishing it through a sharing
+service, you give us a worldwide, non-exclusive, royalty-free licence. It lets us store, copy,
+display and distribute the creation, and adapt it (for example, to keep it working with new
+versions of the Game), in connection with running and promoting the Game. We will credit you where
+reasonably possible. The licence ends when you delete the creation, except for copies other people
+already have, creations other players have already built from it (see below), and promotional
+material made before you deleted it.
 
-**Other players can build on what you publish.** When you publish a creation, you also give
-every other player of the Game a worldwide, non-exclusive, royalty-free licence to use it in the
-Game, to build it into their own levels and other creations, and to share and publish those
-creations through the Game's features. The Game credits you in creations built from yours. This
-licence doesn't end when you delete your creation, for creations other players built from it
-before then. Likewise, when you build another player's published creation into yours, you may
-publish the result only through the Game's features, and you must not remove or change the
-credit the Game gives them.
+**Other players can build on what you publish.** When you publish a creation, you also give every
+other player of the Game a worldwide, non-exclusive, royalty-free licence to:
+
+- use it in the Game;
+- change it and build it into their own levels and other creations;
+- share and publish those creations through the Game's features, on any sharing service, and give
+  that service and us the rights each needs to host and share them.
+
+Players who build on those creations in turn have the same licence to your part of them. If you
+don't want other players to build on a creation, don't publish it.
+
+- **Credit.** When a level includes your published creation, the Game records a credit to you in
+  the level and shows it to other players. Players don't owe you any other credit or any payment.
+- **If you delete your creation,** nobody gets a new licence to it from then on, but the licence
+  continues for creations that other players built from it before then, and for creations built
+  from those.
+- **When you build on other players' creations,** you may share and publish the result only
+  through the Game's features, you may not sell it, and you must not remove or change the credits
+  the Game records.
+
+**Building a level together.** When you edit a level with other players in a shared session, each
+of you keeps ownership of what you add, and you give everyone in the session the same licence to
+your part of the level as if you had published it. Any of them may save a copy and publish it. The
+Game records the display name of everyone who edited the level and shows those names with it,
+including in its public description.
 
 **What your creations must not contain.** By sharing a creation, you confirm you have the right
 to share it. Your creations must not:
@@ -113,12 +134,11 @@ to share it. Your creations must not:
 - contain other people's personal information without their permission;
 - contain malicious files or code.
 
-**The Steam Workshop and mod.io.** Workshop items are also covered by Steam's
-[Workshop Legal Agreement](https://steamcommunity.com/sharedfiles/workshoplegalagreement), and
-mod.io items by mod.io's [Terms of Use](https://mod.io/legal/terms) and
-[Acceptable Use Policy](https://mod.io/legal/aup). Other players' creations are theirs, not
-ours. We don't check them in advance, and you download and use them at your own risk. We may
-hide creations from the Game, refuse to support them or report them to Steam or mod.io.
+**Other players' creations** are theirs, not ours. We don't check them in advance, and you
+download and use them at your own risk. If a creation breaks these Terms or someone's rights, we
+may hide it from the Game, refuse to support it, or remove it from a sharing service or ask that
+service to. We may do the same with creations built from it, whatever licence they were built
+under.
 
 **Feedback.** If you send us ideas or suggestions, we may use them freely, without paying or
 crediting you.
@@ -137,32 +157,34 @@ If you think something in the Game, or shared through it, infringes your copyrig
    copyright owner or are authorized to act for them;
 6. your physical or electronic signature.
 
-For Steam Workshop items, you can also use Steam's own copyright reporting process, and for
-mod.io items, mod.io's.
+For something published through a sharing service, you can also use that service's own copyright
+reporting process.
 
 ## 8. Playing online
 
 Treat other players with respect. No harassment, hate speech, threats, cheating or offensive
-lobby names or display names. Every lobby, its name and its host's display name can be seen by
-every player in the lobby list. Online matches are peer-to-peer, so we can't watch them as they
-happen. You can report players through your store's tools or by emailing us, and report a
-mod.io item from the Game's Mods window. We may block players from our lobby service if they
-break these Terms.
+lobby names or display names. There are no private lobbies: other players with the same version
+of the Game can see your lobby and its name in the lobby list. Online matches are peer-to-peer,
+so we can't watch them as they happen. You can report players through your store's tools or by
+emailing us, and report a creation on mod.io from the Game's Mods window. We may block players
+from our lobby service if they break these Terms.
 
 ## 9. Other companies' services
 
 Steam, the Epic Games Store, Epic Online Services, itch.io, mod.io, Discord and the other sites
 that sell the Game are run by other companies. We are not responsible for their services, their
-availability or what they do with your information. Our lobby service runs on Cloudflare, and
-online play depends on it being available. Features that rely on them may change or stop working if
-those companies change their services. Section 10 says more about Epic Online Services.
+availability or what they do with your information. Our own lobby service, which online play
+needs, and the web version run on Cloudflare's network. Features that rely on any of these
+companies may change or stop working if they change their services. Section 10 says more about
+Epic Online Services.
 
 ## 10. Epic Online Services
 
 **10.1 What it is.** The Epic Games Store version of the Game uses Epic Online Services, software
 and online services provided by Epic Games, Inc. and its affiliates, including Epic Games
 Commerce GmbH (together, "Epic"), for features such as signing in with your Epic account, your
-online presence, invites and the Epic overlay. Other versions of the Game don't include it. In
+online presence, invites, achievements and the Epic overlay. It doesn't run online matches, which
+use our own lobby service. Other versions of the Game don't include Epic Online Services. In
 this section, "Epic Materials" means the Epic Online Services software development kit included
 in the Game, the Epic Online Services themselves, and any other software, data or materials that
 Epic provides and the Game includes or uses.
@@ -194,10 +216,10 @@ This restriction does not apply to the extent applicable law expressly permits a
 it.
 
 **10.6 Your data.** When you use these features, the Game and Epic exchange the data needed to
-run them, such as your Epic account ID, your display name, your presence and network information
-(such as your IP address). Epic may process this data in the United States and other countries.
-Our [Privacy Policy](privacy) explains what we and Epic collect and why. Epic's own terms and
-privacy policy also apply to your Epic Games account.
+run them, such as your Epic account ID, your display name, your presence, your achievements and
+network information (such as your IP address). Epic may process this data in the United States
+and other countries. Our [Privacy Policy](privacy) explains what we and Epic collect and why.
+Epic's own terms and privacy policy also apply to your Epic Games account.
 
 **10.7 Third-party notices.** The Epic Materials include third-party software. Its licence and
 attribution notices are in the Licenses window in the Game, together with the third-party notices
@@ -212,15 +234,15 @@ applies to the fullest extent the law allows.
 
 We may update the Game, usually automatically through the store you got it from (a direct
 download may need you to download the update yourself), and we may add, change or remove
-features. We may also stop supporting online features such as multiplayer, the web version, the
-Steam Workshop or mod.io.
+features. We may also stop supporting online features such as multiplayer, the web version or
+publishing and downloading creations, or change which sharing service a version of the Game uses.
 If we do, we will try to give reasonable notice on the Game's store pages.
 
 ## 12. Purchases and refunds
 
 You buy the Game through a store, such as Steam, the Epic Games Store, itch.io or another site,
-and that store's refund policy applies. We don't handle payments. Currency, items and progress earned in
-the Game have no real-world value and can't be exchanged for money.
+and that store's refund policy applies. We don't handle payments. Currency, items and progress
+earned in the Game have no real-world value and can't be exchanged for money.
 
 ## 13. Ownership
 
